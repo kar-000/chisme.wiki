@@ -1,3 +1,7 @@
 Welcome to the chisme wiki!
 
-* [how to install chisme as a user](https://github.com/kar-000/chisme/wiki/How-to-Install-the-chisme-PWA-app) 
+* [How to install chisme as a PWA](https://github.com/kar-000/chisme/wiki/How-to-Install-the-chisme-PWA-app)
+* [Message formatting reference](https://github.com/kar-000/chisme/wiki/Markdown%E2%80%90like-Formatting)
+* [Voice messages](https://github.com/kar-000/chisme/wiki/Voice-Messages)
+* [Message reminders](https://github.com/kar-000/chisme/wiki/Message-Reminders)
+* [Channel notes](https://github.com/kar-000/chisme/wiki/Channel-Notes)
