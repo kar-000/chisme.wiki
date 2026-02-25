@@ -7,6 +7,8 @@ Welcome to the chisme wiki!
 **Features**
 * [Message bookmarks](https://github.com/kar-000/chisme/wiki/Message-Bookmarks)
 * [Polls](https://github.com/kar-000/chisme/wiki/Polls)
+* [Keyword notifications](https://github.com/kar-000/chisme/wiki/Keyword-Notifications)
+* [Message search](https://github.com/kar-000/chisme/wiki/Search)
 * [Do Not Disturb / Quiet Hours](https://github.com/kar-000/chisme/wiki/Do-Not-Disturb)
 * [Voice messages](https://github.com/kar-000/chisme/wiki/Voice-Messages)
 * [Message reminders](https://github.com/kar-000/chisme/wiki/Message-Reminders)
